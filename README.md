@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @K3yboard-S4murai
 - 👀 I’m interested in learning as much as possible 
-- 🌱 I’m currently learning software engineering in college completed.... starting oct.2026 masters in cybersecurity jan 4th 2027
+- 🌱 I’m currently learning software engineering in college completed oct.2026.... starting masters in cybersecurity jan 4th 2027
 - 💞️ I’m looking to collaborate on school projects 
 - 📫 How to reach me royliles02@gmail.com
 
